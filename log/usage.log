@@ -1,0 +1,779 @@
+2025-07-16 15:26:25 - [32minfo[39m: Creating configuration file...
+2025-07-16 15:26:25 - [32minfo[39m: Adding new script(s) in package.json...
+2025-07-16 15:26:25 - [32minfo[39m: Setup completed
+2025-07-16 15:30:23 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 15:30:23 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:30:23 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:30:23 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:30:23 - [32minfo[39m: SDK run started with id: 42061638-1751-4688-9b83-c32e93b15ec5
+2025-07-16 15:30:23 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:30:23 - [32minfo[39m: SDK run started with id: 42061638-1751-4688-9b83-c32e93b15ec5
+2025-07-16 15:30:28 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 15:30:28 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 15:30:28 - [32minfo[39m: SDK run ended for id: 42061638-1751-4688-9b83-c32e93b15ec5, testhub id: undefined
+2025-07-16 15:30:28 - [32minfo[39m: SDK run ended for id: 42061638-1751-4688-9b83-c32e93b15ec5, testhub id: undefined
+2025-07-16 15:31:31 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 15:31:31 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:31:31 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:31:31 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:31:31 - [32minfo[39m: SDK run started with id: 42e9eb93-4f2c-4b36-972e-0dccb6a0745b
+2025-07-16 15:31:31 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:31:31 - [32minfo[39m: SDK run started with id: 42e9eb93-4f2c-4b36-972e-0dccb6a0745b
+2025-07-16 15:31:38 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 15:31:38 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 15:31:38 - [32minfo[39m: SDK run ended for id: 42e9eb93-4f2c-4b36-972e-0dccb6a0745b, testhub id: undefined
+2025-07-16 15:31:38 - [32minfo[39m: SDK run ended for id: 42e9eb93-4f2c-4b36-972e-0dccb6a0745b, testhub id: undefined
+2025-07-16 15:35:15 - [32minfo[39m: Creating configuration file...
+2025-07-16 15:35:15 - [32minfo[39m: Setup completed
+2025-07-16 15:36:36 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 15:36:36 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:36:36 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:36:36 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:36:36 - [32minfo[39m: SDK run started with id: dc75cbe3-60ea-45f1-a929-fdbaa70a2948
+2025-07-16 15:36:36 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 15:36:38 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 15:36:38 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 15:36:36 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:36:36 - [32minfo[39m: SDK run started with id: dc75cbe3-60ea-45f1-a929-fdbaa70a2948
+2025-07-16 15:36:36 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 15:36:38 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 15:36:38 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 15:36:38 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 15:36:38 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 15:36:38 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 15:36:38 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 15:36:38 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 15:36:38 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 15:37:44 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:37:44 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 15:37:44 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:37:44 - [32minfo[39m: SDK run started with id: cea70028-ae89-4c6e-893e-e3a708019e93
+2025-07-16 15:37:44 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 15:38:01 - [32minfo[39m: Local binary started successfully
+2025-07-16 15:37:44 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:37:44 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:37:44 - [32minfo[39m: SDK run started with id: cea70028-ae89-4c6e-893e-e3a708019e93
+2025-07-16 15:37:44 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 15:38:01 - [32minfo[39m: Local binary started successfully
+2025-07-16 15:38:07 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:38:07 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:38:07 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:38:11 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 15:38:11 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 15:38:11 - [32minfo[39m: SDK run ended for id: cea70028-ae89-4c6e-893e-e3a708019e93, testhub id: undefined
+2025-07-16 15:38:11 - [32minfo[39m: SDK run ended for id: cea70028-ae89-4c6e-893e-e3a708019e93, testhub id: undefined
+2025-07-16 15:38:11 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 15:38:11 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 15:38:11 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 15:38:11 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 15:45:21 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 15:45:21 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:45:21 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:45:21 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:45:21 - [32minfo[39m: SDK run started with id: 30218722-ec53-45f8-bf59-484a6638829b
+2025-07-16 15:45:22 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 15:45:41 - [32minfo[39m: Local binary started successfully
+2025-07-16 15:45:21 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:45:21 - [32minfo[39m: SDK run started with id: 30218722-ec53-45f8-bf59-484a6638829b
+2025-07-16 15:45:22 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 15:45:41 - [32minfo[39m: Local binary started successfully
+2025-07-16 15:45:53 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:45:53 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:45:53 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:46:04 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:46:04 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:46:04 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:46:14 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 15:46:14 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 15:46:14 - [32minfo[39m: SDK run ended for id: 30218722-ec53-45f8-bf59-484a6638829b, testhub id: undefined
+2025-07-16 15:46:14 - [32minfo[39m: SDK run ended for id: 30218722-ec53-45f8-bf59-484a6638829b, testhub id: undefined
+2025-07-16 15:46:14 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 15:46:14 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 15:46:14 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 15:46:14 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 15:50:03 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 15:50:03 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:50:03 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:50:03 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:50:03 - [32minfo[39m: SDK run started with id: a0d0cd2b-3aae-4b2f-8111-26ddce2f465d
+2025-07-16 15:50:03 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 15:50:03 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:50:04 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 15:50:03 - [32minfo[39m: SDK run started with id: a0d0cd2b-3aae-4b2f-8111-26ddce2f465d
+2025-07-16 15:50:03 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 15:50:04 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 15:50:04 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 15:50:04 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 15:50:04 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 15:50:04 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 15:50:04 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 15:50:04 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 15:50:04 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 15:50:04 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 15:55:37 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:55:37 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 15:55:37 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 15:55:37 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:55:37 - [32minfo[39m: SDK run started with id: 6cdf5381-6998-4fb5-bc6e-06b43cae405e
+2025-07-16 15:55:37 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 15:55:47 - [32minfo[39m: Local binary started successfully
+2025-07-16 15:55:37 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 15:55:37 - [32minfo[39m: SDK run started with id: 6cdf5381-6998-4fb5-bc6e-06b43cae405e
+2025-07-16 15:55:37 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 15:55:47 - [32minfo[39m: Local binary started successfully
+2025-07-16 15:55:53 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:55:53 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:55:53 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:56:03 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:56:03 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:56:03 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 15:56:11 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 15:56:11 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 15:56:11 - [32minfo[39m: SDK run ended for id: 6cdf5381-6998-4fb5-bc6e-06b43cae405e, testhub id: undefined
+2025-07-16 15:56:11 - [32minfo[39m: SDK run ended for id: 6cdf5381-6998-4fb5-bc6e-06b43cae405e, testhub id: undefined
+2025-07-16 15:56:11 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 15:56:11 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 15:56:11 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 15:56:11 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 16:00:39 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:00:39 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:00:39 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:00:39 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:00:39 - [32minfo[39m: SDK run started with id: 40def573-38b7-4512-a153-cd3d54a6ea1b
+2025-07-16 16:00:39 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:00:39 - [32minfo[39m: SDK run started with id: 40def573-38b7-4512-a153-cd3d54a6ea1b
+2025-07-16 16:00:54 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:00:54 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:00:54 - [32minfo[39m: SDK run ended for id: 40def573-38b7-4512-a153-cd3d54a6ea1b, testhub id: undefined
+2025-07-16 16:00:54 - [32minfo[39m: SDK run ended for id: 40def573-38b7-4512-a153-cd3d54a6ea1b, testhub id: undefined
+2025-07-16 16:03:23 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:03:23 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:03:23 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:03:23 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:03:23 - [32minfo[39m: SDK run started with id: 95fc2400-036a-4d99-94f3-d449602d73cb
+2025-07-16 16:03:23 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 16:03:23 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:03:24 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 16:03:23 - [32minfo[39m: SDK run started with id: 95fc2400-036a-4d99-94f3-d449602d73cb
+2025-07-16 16:03:24 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 16:03:23 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 16:03:24 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 16:03:24 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 16:03:24 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:03:24 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:03:24 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:03:24 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:03:24 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:03:24 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:04:04 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:04:04 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:04:04 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:04:04 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:04:04 - [32minfo[39m: SDK run started with id: 8c5fa69f-fe12-45e4-bc0e-37dc4f22319f
+2025-07-16 16:04:04 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 16:04:15 - [32minfo[39m: Local binary started successfully
+2025-07-16 16:04:04 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:04:04 - [32minfo[39m: SDK run started with id: 8c5fa69f-fe12-45e4-bc0e-37dc4f22319f
+2025-07-16 16:04:04 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 16:04:15 - [32minfo[39m: Local binary started successfully
+2025-07-16 16:04:21 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:04:21 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:04:21 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:04:34 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:04:34 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:04:35 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:04:42 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:04:42 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:04:42 - [32minfo[39m: SDK run ended for id: 8c5fa69f-fe12-45e4-bc0e-37dc4f22319f, testhub id: undefined
+2025-07-16 16:04:42 - [32minfo[39m: SDK run ended for id: 8c5fa69f-fe12-45e4-bc0e-37dc4f22319f, testhub id: undefined
+2025-07-16 16:04:43 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 16:04:43 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 16:04:43 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 16:04:43 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 16:05:05 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:05:05 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:05:05 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:05:05 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:05:05 - [32minfo[39m: SDK run started with id: e80284c2-0913-4029-8d6b-c1f57514ad5a
+2025-07-16 16:05:06 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 16:05:06 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 16:05:05 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:05:06 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:05:05 - [32minfo[39m: SDK run started with id: e80284c2-0913-4029-8d6b-c1f57514ad5a
+2025-07-16 16:05:06 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 16:05:06 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 16:05:06 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:05:06 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:05:06 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:05:06 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:05:06 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:07:02 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:07:02 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:07:02 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:07:02 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:07:02 - [32minfo[39m: SDK run started with id: a4f1b8d8-78ff-406c-9c88-f9a130a19523
+2025-07-16 16:07:13 - [32minfo[39m: Local binary started successfully
+2025-07-16 16:07:02 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:07:02 - [32minfo[39m: SDK run started with id: a4f1b8d8-78ff-406c-9c88-f9a130a19523
+2025-07-16 16:07:13 - [32minfo[39m: Local binary started successfully
+2025-07-16 16:07:17 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:07:17 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:07:17 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:07:25 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:07:25 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:07:25 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:07:32 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:07:32 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:07:32 - [32minfo[39m: SDK run ended for id: a4f1b8d8-78ff-406c-9c88-f9a130a19523, testhub id: undefined
+2025-07-16 16:07:32 - [32minfo[39m: SDK run ended for id: a4f1b8d8-78ff-406c-9c88-f9a130a19523, testhub id: undefined
+2025-07-16 16:07:32 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 16:07:32 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 16:07:32 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 16:07:32 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 16:08:34 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:08:34 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:08:34 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:08:34 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:08:34 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:08:34 - [32minfo[39m: SDK run started with id: 6798cade-1031-47e8-abca-3c76b9e1e045
+2025-07-16 16:08:34 - [32minfo[39m: SDK run started with id: 6798cade-1031-47e8-abca-3c76b9e1e045
+2025-07-16 16:08:35 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 16:08:35 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 16:08:35 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 16:08:35 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 16:08:35 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:08:35 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:08:35 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:08:35 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:08:35 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:08:35 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:09:25 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:09:25 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:09:25 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:09:25 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:09:25 - [32minfo[39m: SDK run started with id: a75eba29-7206-4c78-b470-7dd7f9529b59
+2025-07-16 16:09:36 - [32minfo[39m: Local binary started successfully
+2025-07-16 16:09:25 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:09:25 - [32minfo[39m: SDK run started with id: a75eba29-7206-4c78-b470-7dd7f9529b59
+2025-07-16 16:09:36 - [32minfo[39m: Local binary started successfully
+2025-07-16 16:09:41 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:09:41 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:09:41 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:09:50 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:09:50 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:09:50 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:09:58 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:09:58 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:09:58 - [32minfo[39m: SDK run ended for id: a75eba29-7206-4c78-b470-7dd7f9529b59, testhub id: undefined
+2025-07-16 16:09:58 - [32minfo[39m: SDK run ended for id: a75eba29-7206-4c78-b470-7dd7f9529b59, testhub id: undefined
+2025-07-16 16:09:58 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 16:09:58 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 16:09:58 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 16:09:58 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 16:13:35 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:13:35 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:13:35 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:13:35 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:13:35 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:13:35 - [32minfo[39m: SDK run started with id: f9a88185-f4f8-4ce0-beb2-1168b7670e19
+2025-07-16 16:13:37 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 16:13:35 - [32minfo[39m: SDK run started with id: f9a88185-f4f8-4ce0-beb2-1168b7670e19
+2025-07-16 16:13:37 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 16:13:37 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 16:13:37 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 16:13:37 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:13:37 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:13:37 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:13:37 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:13:37 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:13:37 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:14:01 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:14:01 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:14:01 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:14:01 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:14:01 - [32minfo[39m: SDK run started with id: 28bfa1c2-12e6-46ab-b908-64de54cd3679
+2025-07-16 16:14:12 - [32minfo[39m: Local binary started successfully
+2025-07-16 16:14:01 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:14:01 - [32minfo[39m: SDK run started with id: 28bfa1c2-12e6-46ab-b908-64de54cd3679
+2025-07-16 16:14:12 - [32minfo[39m: Local binary started successfully
+2025-07-16 16:14:16 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:14:16 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:14:16 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:14:25 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:14:25 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:14:25 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:14:33 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:14:33 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:14:33 - [32minfo[39m: SDK run ended for id: 28bfa1c2-12e6-46ab-b908-64de54cd3679, testhub id: undefined
+2025-07-16 16:14:33 - [32minfo[39m: SDK run ended for id: 28bfa1c2-12e6-46ab-b908-64de54cd3679, testhub id: undefined
+2025-07-16 16:14:33 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 16:14:33 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 16:14:33 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 16:14:33 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 16:21:36 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:21:37 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:21:37 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:21:37 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:21:37 - [32minfo[39m: SDK run started with id: 1316916e-494b-4d46-a846-b2af54a01c90
+2025-07-16 16:21:55 - [32minfo[39m: Local binary started successfully
+2025-07-16 16:21:37 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:21:37 - [32minfo[39m: SDK run started with id: 1316916e-494b-4d46-a846-b2af54a01c90
+2025-07-16 16:21:55 - [32minfo[39m: Local binary started successfully
+2025-07-16 16:22:02 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:22:02 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:22:02 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:22:12 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:22:12 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:22:12 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:22:23 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:22:23 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:22:23 - [32minfo[39m: SDK run ended for id: 1316916e-494b-4d46-a846-b2af54a01c90, testhub id: undefined
+2025-07-16 16:22:23 - [32minfo[39m: SDK run ended for id: 1316916e-494b-4d46-a846-b2af54a01c90, testhub id: undefined
+2025-07-16 16:22:23 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 16:22:23 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 16:22:23 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 16:22:23 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 16:26:28 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:26:28 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:26:28 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:26:28 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:26:28 - [32minfo[39m: SDK run started with id: 6cbdd0cf-c293-4a1f-a5ba-d2d8dc9f8a6c
+2025-07-16 16:26:29 - [31merror[39m: TypeError: Cannot read properties of null (reading 'split')
+    at exports.<computed> [as compareVersions] (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\helper.js:1:134567)
+    at BrowserStackSetup.preInitialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:11682)
+    at BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:13627)
+    at run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8292)
+    at Object.LZNmf (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3684)
+    at captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3849)
+    at Object.qWHOJ (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9231)
+    at C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9551
+    at _.applyBuilderUpdateUsageAndParse (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7435)
+    at _.runCommand (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7078)
+2025-07-16 16:26:29 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:26:28 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:26:28 - [32minfo[39m: SDK run started with id: 6cbdd0cf-c293-4a1f-a5ba-d2d8dc9f8a6c
+2025-07-16 16:26:29 - [31merror[39m: TypeError: Cannot read properties of null (reading 'split')
+    at exports.<computed> [as compareVersions] (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\helper.js:1:134567)
+    at BrowserStackSetup.preInitialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:11682)
+    at BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:13627)
+    at run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8292)
+    at Object.LZNmf (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3684)
+    at captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3849)
+    at Object.qWHOJ (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9231)
+    at C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9551
+    at _.applyBuilderUpdateUsageAndParse (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7435)
+    at _.runCommand (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7078)
+2025-07-16 16:26:29 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:26:38 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:26:38 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:26:38 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:26:38 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:26:38 - [32minfo[39m: SDK run started with id: d03e5592-9361-4b38-b828-e1c940e6ed12
+2025-07-16 16:26:38 - [31merror[39m: TypeError: Cannot read properties of null (reading 'split')
+    at exports.<computed> [as compareVersions] (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\helper.js:1:134567)
+    at BrowserStackSetup.preInitialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:11682)
+    at BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:13627)
+    at run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8292)
+    at Object.LZNmf (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3684)
+    at captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3849)
+    at Object.qWHOJ (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9231)
+    at C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9551
+    at _.applyBuilderUpdateUsageAndParse (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7435)
+    at _.runCommand (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7078)
+2025-07-16 16:26:38 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:26:38 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:26:38 - [32minfo[39m: SDK run started with id: d03e5592-9361-4b38-b828-e1c940e6ed12
+2025-07-16 16:26:38 - [31merror[39m: TypeError: Cannot read properties of null (reading 'split')
+    at exports.<computed> [as compareVersions] (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\helper.js:1:134567)
+    at BrowserStackSetup.preInitialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:11682)
+    at BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:13627)
+    at run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8292)
+    at Object.LZNmf (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3684)
+    at captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3849)
+    at Object.qWHOJ (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9231)
+    at C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9551
+    at _.applyBuilderUpdateUsageAndParse (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7435)
+    at _.runCommand (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7078)
+2025-07-16 16:26:38 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:27:53 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:27:53 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:27:53 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:27:53 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:27:53 - [32minfo[39m: SDK run started with id: 31377e4b-5b9d-49d9-a063-70d87ad1c391
+2025-07-16 16:27:53 - [31merror[39m: TypeError: Cannot read properties of null (reading 'split')
+    at exports.<computed> [as compareVersions] (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\helper.js:1:134567)
+    at BrowserStackSetup.preInitialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:11682)
+    at BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:13627)
+    at run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8292)
+    at Object.LZNmf (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3684)
+    at captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3849)
+    at Object.qWHOJ (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9231)
+    at C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9551
+    at _.applyBuilderUpdateUsageAndParse (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7435)
+    at _.runCommand (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7078)
+2025-07-16 16:27:53 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:27:53 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:27:53 - [32minfo[39m: SDK run started with id: 31377e4b-5b9d-49d9-a063-70d87ad1c391
+2025-07-16 16:27:53 - [31merror[39m: TypeError: Cannot read properties of null (reading 'split')
+    at exports.<computed> [as compareVersions] (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\helper.js:1:134567)
+    at BrowserStackSetup.preInitialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:11682)
+    at BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:13627)
+    at run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8292)
+    at Object.LZNmf (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3684)
+    at captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3849)
+    at Object.qWHOJ (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9231)
+    at C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9551
+    at _.applyBuilderUpdateUsageAndParse (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7435)
+    at _.runCommand (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7078)
+2025-07-16 16:27:53 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:29:45 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:29:45 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:29:45 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:29:45 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:29:45 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:29:45 - [32minfo[39m: SDK run started with id: 7c03a576-f4c3-4155-afb7-7cbc679dc125
+2025-07-16 16:29:45 - [32minfo[39m: SDK run started with id: 7c03a576-f4c3-4155-afb7-7cbc679dc125
+2025-07-16 16:29:45 - [31merror[39m: TypeError: Cannot read properties of null (reading 'split')
+    at exports.<computed> [as compareVersions] (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\helper.js:1:134567)
+    at BrowserStackSetup.preInitialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:11682)
+    at BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:13627)
+    at run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8292)
+    at Object.LZNmf (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3684)
+    at captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3849)
+    at Object.qWHOJ (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9231)
+    at C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9551
+    at _.applyBuilderUpdateUsageAndParse (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7435)
+    at _.runCommand (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7078)
+2025-07-16 16:29:45 - [31merror[39m: TypeError: Cannot read properties of null (reading 'split')
+    at exports.<computed> [as compareVersions] (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\helper.js:1:134567)
+    at BrowserStackSetup.preInitialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:11682)
+    at BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:13627)
+    at run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8292)
+    at Object.LZNmf (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3684)
+    at captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3849)
+    at Object.qWHOJ (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9231)
+    at C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:9551
+    at _.applyBuilderUpdateUsageAndParse (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7435)
+    at _.runCommand (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\yargs\build\index.cjs:1:7078)
+2025-07-16 16:29:45 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:29:45 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:31:59 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:31:59 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:31:59 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:31:59 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:31:59 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:31:59 - [32minfo[39m: SDK run started with id: 70d8e51b-479d-4704-806d-981367563009
+2025-07-16 16:31:59 - [32minfo[39m: SDK run started with id: 70d8e51b-479d-4704-806d-981367563009
+2025-07-16 16:32:00 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 16:32:00 - [31merror[39m: Error: LocalError: Couldn't find binary file
+    at BrowserStackSetup.setupBrowserstackLocal (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:17591)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async BrowserStackSetup.initialize (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:14872)
+    at async run (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\cucumber-js\command.js:2:8259)
+    at async captureError (C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js:2:3825)
+2025-07-16 16:32:00 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 16:32:00 - [31merror[39m: EPERM: operation not permitted, unlink 'C:\Users\ShakthiDharunR\.browserstack\BrowserStackLocal.exe'
+2025-07-16 16:32:00 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:32:00 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:32:00 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:32:00 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:32:00 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:32:00 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:32:15 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:32:15 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:32:15 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:32:15 - [32minfo[39m: SDK run started with id: d0e98bca-79f7-4c2e-8818-71d4230f9ce7
+2025-07-16 16:32:26 - [32minfo[39m: Local binary started successfully
+2025-07-16 16:32:15 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:32:15 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:32:15 - [32minfo[39m: SDK run started with id: d0e98bca-79f7-4c2e-8818-71d4230f9ce7
+2025-07-16 16:32:26 - [32minfo[39m: Local binary started successfully
+2025-07-16 16:32:32 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:32:32 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:32:32 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:32:46 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:32:47 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:32:47 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:32:58 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:32:58 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:32:58 - [32minfo[39m: SDK run ended for id: d0e98bca-79f7-4c2e-8818-71d4230f9ce7, testhub id: undefined
+2025-07-16 16:32:58 - [32minfo[39m: SDK run ended for id: d0e98bca-79f7-4c2e-8818-71d4230f9ce7, testhub id: undefined
+2025-07-16 16:32:58 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 16:32:58 - [31merror[39m: spawn wmic.exe ENOENT
+2025-07-16 16:32:58 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 16:32:58 - [31merror[39m: Cannot read properties of undefined (reading 'map')
+2025-07-16 16:34:32 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:34:32 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:34:32 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:34:32 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:34:32 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:34:32 - [32minfo[39m: SDK run started with id: 75b7ae01-f081-41c2-9833-f423cf6a0b07
+2025-07-16 16:34:32 - [32minfo[39m: SDK run started with id: 75b7ae01-f081-41c2-9833-f423cf6a0b07
+2025-07-16 16:34:37 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:34:37 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:34:37 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:34:45 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:34:45 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:34:45 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:34:54 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:34:54 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:34:54 - [32minfo[39m: SDK run ended for id: 75b7ae01-f081-41c2-9833-f423cf6a0b07, testhub id: undefined
+2025-07-16 16:34:54 - [32minfo[39m: SDK run ended for id: 75b7ae01-f081-41c2-9833-f423cf6a0b07, testhub id: undefined
+2025-07-16 16:34:54 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:34:54 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:34:54 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:34:54 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:35:47 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:35:47 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:35:47 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:35:47 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:35:47 - [32minfo[39m: SDK run started with id: 445e39c3-a2c7-44f4-8f58-c6fa413e3d02
+2025-07-16 16:35:47 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:35:47 - [32minfo[39m: SDK run started with id: 445e39c3-a2c7-44f4-8f58-c6fa413e3d02
+2025-07-16 16:35:54 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:35:54 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:35:55 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:36:06 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:36:06 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:36:07 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:36:15 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:36:15 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:36:15 - [32minfo[39m: SDK run ended for id: 445e39c3-a2c7-44f4-8f58-c6fa413e3d02, testhub id: undefined
+2025-07-16 16:36:15 - [32minfo[39m: SDK run ended for id: 445e39c3-a2c7-44f4-8f58-c6fa413e3d02, testhub id: undefined
+2025-07-16 16:36:16 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:36:16 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:36:16 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:36:16 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:36:29 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:36:29 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:36:29 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:36:29 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:36:29 - [32minfo[39m: SDK run started with id: c227cf11-c9a3-44f4-baed-456bea4d234f
+2025-07-16 16:36:29 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:36:29 - [32minfo[39m: SDK run started with id: c227cf11-c9a3-44f4-baed-456bea4d234f
+2025-07-16 16:36:35 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:36:35 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:36:35 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:36:46 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:36:46 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:36:46 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:36:55 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:36:55 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:36:55 - [32minfo[39m: SDK run ended for id: c227cf11-c9a3-44f4-baed-456bea4d234f, testhub id: undefined
+2025-07-16 16:36:55 - [32minfo[39m: SDK run ended for id: c227cf11-c9a3-44f4-baed-456bea4d234f, testhub id: undefined
+2025-07-16 16:36:56 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:36:56 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:36:56 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:36:56 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:39:58 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:39:58 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:39:58 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:39:58 - [32minfo[39m: SDK run started with id: 25bc21c2-aa02-42f5-b721-5ca0eb4d0bf6
+2025-07-16 16:39:58 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:39:58 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:39:58 - [32minfo[39m: SDK run started with id: 25bc21c2-aa02-42f5-b721-5ca0eb4d0bf6
+2025-07-16 16:40:14 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:40:14 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:40:15 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:40:42 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:40:42 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:40:42 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:40:54 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:40:54 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:40:54 - [32minfo[39m: SDK run ended for id: 25bc21c2-aa02-42f5-b721-5ca0eb4d0bf6, testhub id: undefined
+2025-07-16 16:40:54 - [32minfo[39m: SDK run ended for id: 25bc21c2-aa02-42f5-b721-5ca0eb4d0bf6, testhub id: undefined
+2025-07-16 16:40:55 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:40:55 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:40:55 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:40:55 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:42:02 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:42:02 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:42:02 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:42:02 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:42:02 - [32minfo[39m: SDK run started with id: be2a1571-c713-47e6-b9fa-db644595ff91
+2025-07-16 16:42:02 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 16:42:02 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:42:02 - [32minfo[39m: SDK run started with id: be2a1571-c713-47e6-b9fa-db644595ff91
+2025-07-16 16:42:02 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 16:42:15 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:42:15 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:42:15 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:42:28 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:42:28 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:42:28 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:42:37 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:42:37 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:42:37 - [32minfo[39m: SDK run ended for id: be2a1571-c713-47e6-b9fa-db644595ff91, testhub id: undefined
+2025-07-16 16:42:37 - [32minfo[39m: SDK run ended for id: be2a1571-c713-47e6-b9fa-db644595ff91, testhub id: undefined
+2025-07-16 16:42:37 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:42:37 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:42:37 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:42:37 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:58:33 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 16:58:33 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:58:33 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 16:58:33 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:58:33 - [32minfo[39m: SDK run started with id: 8797987f-b799-4658-a8cc-262a69768a16
+2025-07-16 16:58:33 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 16:58:33 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 16:58:33 - [32minfo[39m: SDK run started with id: 8797987f-b799-4658-a8cc-262a69768a16
+2025-07-16 16:58:33 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 16:58:44 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:58:44 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:58:44 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:58:54 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:58:54 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:58:54 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 16:59:01 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:59:01 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 16:59:01 - [32minfo[39m: SDK run ended for id: 8797987f-b799-4658-a8cc-262a69768a16, testhub id: undefined
+2025-07-16 16:59:01 - [32minfo[39m: SDK run ended for id: 8797987f-b799-4658-a8cc-262a69768a16, testhub id: undefined
+2025-07-16 16:59:02 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:59:02 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 16:59:02 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 16:59:02 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 17:00:15 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 17:00:15 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 17:00:15 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 17:00:15 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 17:00:15 - [32minfo[39m: SDK run started with id: c2cb9438-1515-49a5-9d38-7e3b25df912c
+2025-07-16 17:00:15 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 17:00:15 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 17:00:15 - [32minfo[39m: SDK run started with id: c2cb9438-1515-49a5-9d38-7e3b25df912c
+2025-07-16 17:00:15 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 17:00:22 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:00:22 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:00:22 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:00:32 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:00:32 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:00:32 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:00:44 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 17:00:44 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 17:00:44 - [32minfo[39m: SDK run ended for id: c2cb9438-1515-49a5-9d38-7e3b25df912c, testhub id: undefined
+2025-07-16 17:00:44 - [32minfo[39m: SDK run ended for id: c2cb9438-1515-49a5-9d38-7e3b25df912c, testhub id: undefined
+2025-07-16 17:00:44 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 17:00:44 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 17:00:44 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 17:00:44 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 17:06:01 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 17:06:01 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 17:06:01 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 17:06:01 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 17:06:01 - [32minfo[39m: SDK run started with id: ff1915b0-4ff9-4df2-8d34-5cecaf6b5d38
+2025-07-16 17:06:01 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 17:06:01 - [32minfo[39m: SDK run started with id: ff1915b0-4ff9-4df2-8d34-5cecaf6b5d38
+2025-07-16 17:06:32 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 17:06:32 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 17:06:32 - [32minfo[39m: SDK run ended for id: ff1915b0-4ff9-4df2-8d34-5cecaf6b5d38, testhub id: undefined
+2025-07-16 17:06:32 - [32minfo[39m: SDK run ended for id: ff1915b0-4ff9-4df2-8d34-5cecaf6b5d38, testhub id: undefined
+2025-07-16 17:08:08 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 17:08:08 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 17:08:08 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 17:08:09 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 17:08:09 - [32minfo[39m: SDK run started with id: ed550060-c2fc-4020-a4d2-483eb41d8446
+2025-07-16 17:08:09 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 17:08:09 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 17:08:09 - [32minfo[39m: SDK run started with id: ed550060-c2fc-4020-a4d2-483eb41d8446
+2025-07-16 17:08:09 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 17:08:27 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:08:27 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:08:27 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:08:44 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:08:44 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:08:46 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:08:54 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 17:08:54 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 17:08:54 - [32minfo[39m: SDK run ended for id: ed550060-c2fc-4020-a4d2-483eb41d8446, testhub id: undefined
+2025-07-16 17:08:54 - [32minfo[39m: SDK run ended for id: ed550060-c2fc-4020-a4d2-483eb41d8446, testhub id: undefined
+2025-07-16 17:08:55 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 17:08:55 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 17:08:55 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 17:08:55 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 17:19:30 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 17:19:30 - [32minfo[39m: Reading configs from C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\browserstack.yml
+2025-07-16 17:19:30 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 17:19:30 - [32minfo[39m: SDK run started with id: 4fe01fab-2da7-4759-a572-b988d5035477
+2025-07-16 17:19:30 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 17:19:30 - [32minfo[39m: Log Directory has been set to C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\log
+2025-07-16 17:19:30 - [32minfo[39m: Running SDK with args C:\nvm4w\nodejs\node.exe C:\Users\ShakthiDharunR\Documents\GitHub\Playwright-cucumber-framework-bs\node_modules\browserstack-node-sdk\src\bin\runner.js cucumber-js
+2025-07-16 17:19:30 - [32minfo[39m: SDK run started with id: 4fe01fab-2da7-4759-a572-b988d5035477
+2025-07-16 17:19:30 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2025-07-16 17:19:40 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:19:40 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:19:40 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:19:53 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:19:53 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:19:53 - [32minfo[39m: Configuring to run tests on BrowserStack
+2025-07-16 17:20:04 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 17:20:04 - [31merror[39m: Error while getting build link. Error: RequestError: The "listener" argument must be of type function. Received an instance of Object
+2025-07-16 17:20:04 - [32minfo[39m: SDK run ended for id: 4fe01fab-2da7-4759-a572-b988d5035477, testhub id: undefined
+2025-07-16 17:20:04 - [32minfo[39m: SDK run ended for id: 4fe01fab-2da7-4759-a572-b988d5035477, testhub id: undefined
+2025-07-16 17:20:05 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 17:20:05 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2025-07-16 17:20:05 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.
+2025-07-16 17:20:05 - [32minfo[39m: key-metrics.json file not found, skipping processing for event for cli.

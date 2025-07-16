@@ -1,0 +1,23 @@
+{
+  "devDependencies": {
+    "@cucumber/cucumber": "^8.9.1",
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^24.0.14",
+    "browserstack-node-sdk": "^1.38.1",
+    "dotenv": "^17.2.0",
+    "playwright": "^1.54.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "browserstack": "^1.6.1",
+    "browserstack-local": "^1.5.8",
+    "pino": "^9.7.0"
+  },
+  "scripts": {
+    
+    "test:local": "cucumber-js",
+    "test:bs": "browserstack-node-sdk cucumber-js"
+
+}
+}
